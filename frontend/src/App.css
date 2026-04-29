@@ -1,0 +1,124 @@
+body {
+background-color: #f0f2f5;
+  font-family: Arial, sans-serif;
+color: #333;
+  margin: 0;
+    padding: 0
+}
+
+.app-wrap {
+min-height: 100vh;
+    display: flex;
+flex-direction: column
+}
+
+.h-top {
+  background-color: #2563eb;
+    color: #fff;
+padding: 30px;
+    text-align: center;
+}
+
+.h-top h1 {
+margin: 0;
+    font-size: 2rem
+}
+
+.mn-cnt {
+  padding: 20px;
+    max-width: 1200px;
+margin: 0 auto;
+    display: flex;
+gap: 30px;
+width: 95%
+}
+
+@media (max-width: 800px) {
+  .mn-cnt {
+flex-direction: column;
+  }
+}
+
+.f-sec, .mkt-sec {
+    background: #fff;
+  padding: 30px;
+border-radius: 8px;
+    border: 1px solid #ccc;
+flex: 1
+}
+
+.mkt-sec {
+    flex: 1.5;
+}
+
+.f-sec h2, .mkt-sec h2 {
+  margin-top: 0;
+    color: #2563eb;
+border-bottom: 2px solid #eee;
+    padding-bottom: 10px
+}
+
+.g-box {
+margin-bottom: 15px
+}
+
+.g-box label {
+    display: block;
+  font-weight: bold;
+margin-bottom: 5px
+}
+
+.g-box input, .g-box select {
+  width: 100%;
+    padding: 10px;
+border: 1px solid #bbb;
+    border-radius: 4px
+}
+
+.s-btn {
+background: #2563eb;
+    color: #fff;
+  border: none;
+padding: 12px;
+    width: 100%;
+cursor: pointer;
+    font-weight: bold
+}
+
+.i-grd {
+display: flex;
+    flex-direction: column;
+  gap: 15px
+}
+
+.i-crd {
+    background: #f9f9f9;
+  border: 1px solid #ddd;
+padding: 15px;
+    border-radius: 6px;
+  position: relative
+}
+
+.c-tag {
+  background: #eee;
+    font-size: 11px;
+  padding: 2px 6px;
+    position: absolute;
+top: 10px;
+    right: 10px
+}
+
+.p-txt {
+  font-weight: bold;
+    color: #10b981;
+  font-size: 20px;
+    margin: 10px 0 0 0
+}
+
+.ftr {
+background: #222;
+    color: #ccc;
+  text-align: center;
+    padding: 15px;
+margin-top: auto
+}
